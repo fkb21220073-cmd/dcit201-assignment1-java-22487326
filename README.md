@@ -20,7 +20,6 @@ Navigate into each question folder, compile, and run the test class:
 PROGRAM OUTPUTS
 
 Question 1 (WalletTest)
-
 === Creating Two Wallets ===
 Mr.Frank (029****982): GHS 0.00
 Kwaku Boateng (055****543): GHS 0.00

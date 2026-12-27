@@ -5,6 +5,18 @@ DCIT 201: Programming I — Assignment 1
 • Repository: https://github.com//dcit201-assignment1-java-22487326
 
 
+How to Run
+
+Navigate into each question folder, compile, and run the test class:
+
+ Q1: cd q1-encapsulation && javac *.java && java WalletTest
+
+ Q2: cd q2-inheritance && javac *.java && java VehicleTest
+
+ Q3: cd q3-polymorphism && javac *.java && java PayrollTest
+
+ Q4: cd q4-abstraction && javac *.java && java NotificationTest
+
 
 PROGRAM OUTPUTS
 
